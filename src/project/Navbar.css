@@ -1,0 +1,127 @@
+/* Main container */
+.navbar-container {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Navbar styles */
+.navbar {
+  
+  padding: 12px 20px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+
+
+/* Nav links */
+.navbar-nav .nav-link {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 15px;
+  color: #333 !important;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #2878eb !important;
+}
+
+/* Contact button */
+.contact-btn {
+  border-radius: 10px;
+  padding: 8px 20px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.collapse:not(.show) {
+  display: block;
+}
+.school-logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+ .header-bottom{
+   justify-content: space-between;
+}
+/* Responsive - Mobile */
+/* @media (max-width: 768px) { */
+  
+  /* .contact-btn {
+    display: block !important;
+    margin: 10px auto;
+    text-align: center;
+  }
+  .navbar-brand {
+    display: flex !important;
+  }
+  .header-bottom{
+     padding: 10px 0px !important;
+     position: relative;
+     display: flex;
+  }
+
+  .navbar-toggler {
+    position: absolute;
+    bottom: 25px;
+    right: 15px;
+  } */
+
+/* } */
+@media (max-width: 768px) {
+  .navbar-collapse {
+    position: absolute;
+    top: 100%;       /* place menu below navbar */
+    left: 0;
+    width: 100%;
+    background: #fff;
+    flex-direction: column !important;
+    align-items: flex-start;
+    padding: 10px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  }
+
+  .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .navbar-nav .nav-link {
+    width: 100%;
+    padding: 12px 20px;
+    border-bottom: 1px solid #eee;
+  }
+
+  /* ensure contact button also stacks */
+  .contact-btn {
+    display: block !important;
+    width: 90%;
+    margin: 10px auto;
+    text-align: center;
+  }
+  .navbar{
+    padding: 6px !important;
+  }
+  .contact-btn {
+    display: block !important;
+    margin: 10px auto;
+    text-align: center;
+  }
+  .navbar-brand {
+    display: flex !important;
+  }
+  .header-bottom{
+     position: relative;
+     display: flex;
+  }
+
+  .navbar-toggler {
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+  }
+}

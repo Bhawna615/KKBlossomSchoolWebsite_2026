@@ -1,0 +1,169 @@
+
+.banner-serction {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 60px;
+}
+.home-desc{
+  color: #ffff;
+  font-size: 1.3rem;
+}
+
+/* Responsive font sizes */
+@media (max-width: 992px) {
+  .banner-serction h1 {
+    font-size: 40px !important;
+  }
+  .home-desc {
+    font-size: 1.1rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .banner-serction h1 {
+    font-size: 28px !important;
+  }
+  .home-desc {
+    font-size: 0.95rem !important;
+  }
+}
+/* Tablet */
+@media (max-width: 992px) {
+  .banner-serction .container {
+    top: 30% !important;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .banner-serction {
+   height:80vh !important;
+    padding: 30px 10px;
+    background-size: cover;
+    background-position: top;
+  }
+  .text-center{
+    top:40% !important;
+    padding: 0px 20px !important;
+  }
+}
+/* Tablet */
+@media (max-width: 992px) {
+  .banner-section {
+    padding: 40px 15px;
+    background-position: center top;
+  }
+}
+
+.awards-loader-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.awards-smiley {
+  width: 8em;
+  height: 8em;
+}
+
+.awards-smiley__eye1,
+.awards-smiley__eye2,
+.awards-smiley__mouth1,
+.awards-smiley__mouth2 {
+  animation: eye1 3s ease-in-out infinite;
+}
+
+.awards-smiley__eye1,
+.awards-smiley__eye2 {
+  transform-origin: center;
+  transform-box: view-box;
+}
+
+.awards-smiley__eye2 {
+  animation-name: eye2;
+}
+
+.awards-smiley__mouth1 {
+  animation-name: mouth1;
+}
+
+.awards-smiley__mouth2 {
+  animation-name: mouth2;
+  visibility: hidden;
+}
+
+@keyframes eye1 {
+  from {
+    transform: rotate(-260deg) translate(0, -56px);
+  }
+  50%,
+  60% {
+    animation-timing-function: cubic-bezier(0.17, 0, 0.58, 1);
+    transform: rotate(-40deg) translate(0, -56px) scale(1);
+  }
+  to {
+    transform: rotate(225deg) translate(0, -56px) scale(0.35);
+  }
+}
+
+@keyframes eye2 {
+  from {
+    transform: rotate(-260deg) translate(0, -56px);
+  }
+  50% {
+    transform: rotate(40deg) translate(0, -56px) rotate(-40deg) scale(1);
+  }
+  52.5% {
+    transform: rotate(40deg) translate(0, -56px) rotate(-40deg) scale(1, 0);
+  }
+  55%,
+  70% {
+    animation-timing-function: cubic-bezier(0, 0, 0.28, 1);
+    transform: rotate(40deg) translate(0, -56px) rotate(-40deg) scale(1);
+  }
+  to {
+    transform: rotate(150deg) translate(0, -56px) scale(0.4);
+  }
+}
+
+@keyframes mouth1 {
+  from {
+    animation-timing-function: ease-in;
+    stroke-dasharray: 0 351.86;
+    stroke-dashoffset: 0;
+  }
+  25% {
+    animation-timing-function: ease-out;
+    stroke-dasharray: 175.93 351.86;
+    stroke-dashoffset: 0;
+  }
+  50% {
+    animation-timing-function: steps(1, start);
+    stroke-dasharray: 175.93 351.86;
+    stroke-dashoffset: -175.93;
+    visibility: visible;
+  }
+  75%,
+  to {
+    visibility: hidden;
+  }
+}
+
+@keyframes mouth2 {
+  from {
+    animation-timing-function: steps(1, end);
+    visibility: hidden;
+  }
+  50% {
+    animation-timing-function: ease-in-out;
+    visibility: visible;
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -351.86;
+  }
+}

@@ -1,0 +1,57 @@
+.images-wrapper {
+  overflow: hidden;
+  width: 90%;
+  margin: 100px auto !important;
+  height: 400px; /* default desktop height */
+  border-radius: 25px;
+}
+
+.image-container {
+  display: flex;
+  transition: transform 1s ease-in-out;
+  align-items: stretch;
+  height: 100%; /* take full wrapper height */
+  gap: 10px;
+}
+
+.image-box {
+  aspect-ratio: 4 / 3;
+  flex: 0 0 20%; /* 5 images on desktop */
+  padding: 5px;
+  height: 400px !important;
+  box-sizing: border-box;
+  padding: 5px;
+  margin: 5px;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* show full image without cropping */
+ border-radius: 25px;
+ overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.5s ease-in-out;
+}
+
+.image-box img:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 1024px) {
+  .image-box {
+    flex: 0 0 33.33%;
+  }
+}
+
+@media (max-width: 768px) {
+  .image-box {
+    flex: 0 0 50%;
+  }
+}
+
+@media (max-width: 480px) {
+  .image-box {
+    flex: 0 0 100%;
+  }
+}

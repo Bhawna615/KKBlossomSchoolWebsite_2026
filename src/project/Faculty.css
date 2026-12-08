@@ -1,0 +1,472 @@
+/* ===============================
+   FACULTY PAGE STYLING
+   =============================== */
+
+/* Container */
+.faculty-container {
+  font-family: "Poppins", sans-serif;
+  padding: 150px 60px;
+}
+
+/* Hero Section */
+.faculty-hero {
+  position: relative;
+  background: linear-gradient(rgba(119, 157, 228, 0.6)),
+    url("./photos/school-img-9.jpeg") center/cover no-repeat;
+  border-radius: 15px;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 50px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hero-text {
+  z-index: 1;
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+/* ===============================
+   PRINCIPAL / VICE / COORDINATOR SECTION
+   =============================== */
+
+.principal-section {
+  margin: 40px auto;
+  max-width: 1000px;
+  position: relative;
+}
+
+.principal-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 30px;
+  border-radius: 25px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #fff;
+  position: relative;
+}
+
+/* Principal Card */
+.principal-card.principal-bg {
+   box-shadow: 0 20px 50px rgba(255, 215, 0, 0.5);
+  background: linear-gradient(135deg, #8e8ef9, #74eaea);
+  border: 5px solid #66b3b3;
+}
+
+.principal-card.principal-bg:hover {
+  cursor: pointer;
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(255, 215, 0, 0.5);
+}
+
+
+
+/* Vice Principal Card */
+.principal-card.vice-bg {
+  cursor: pointer;
+  background: linear-gradient(135deg, #a6a6ff, #66b3b3);
+  border: 2px solid #7fb8f0;
+}
+
+.principal-card.vice-bg:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0, 123, 255, 0.3);
+}
+
+
+
+/* Coordinator Card */
+.principal-card.coordinator-bg {
+  background: linear-gradient(135deg, #a6a6ff, #66b3b3);
+  border: 2px solid #7fb8f0;
+}
+
+.principal-card.coordinator-bg:hover {
+  cursor: pointer;
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0, 123, 255, 0.3);
+}
+
+
+
+/* Principal, Vice & Coordinator Image */
+.principal-img {
+  flex: 1;
+  max-width: 250px;
+}
+
+.principal-img img {
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.principal-card:hover .principal-img img {
+  transform: scale(1.05);
+}
+
+/* Info Text */
+.principal-info {
+  flex: 2;
+}
+
+.principal-info h2 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+  color: #2c3e50;
+}
+
+.staff-role {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.staff-qualification {
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.staff-description {
+  line-height: 1.5;
+}
+
+/* ===============================
+   TEACHING STAFF SECTION
+   =============================== */
+
+.teaching-heading {
+  text-align: center;
+  font-size: 2rem;
+  margin: 40px 0 20px 0;
+  color: #2c3e50;
+}
+
+.teaching-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.teaching-card {
+  background: linear-gradient(135deg, #d9e6ff, #cce0ff);
+  border: 2px solid #99ccff;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.teaching-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 123, 255, 0.2);
+}
+
+/* Each teacher has unique image */
+.teaching-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  margin-bottom: 12px;
+}
+.teaching-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.teaching-card h3 {
+  margin: 8px 0;
+  font-size: 20px;
+  color: #2c3e50;
+}
+
+.teaching-card .staff-role {
+  font-weight: 600;
+  color: #007bff;
+  margin-bottom: 4px;
+}
+
+.teaching-card .staff-subject {
+  font-style: italic;
+  color: #333;
+  margin-bottom: 6px;
+}
+/* Admin Office Card */
+.principal-card.admin-bg {
+  background: linear-gradient(135deg, #a6a6ff, #66b3b3);
+  border: 2px solid #7fb8f0;
+  cursor: pointer;
+}
+
+.principal-card.admin-bg:hover {
+  transform: translateY(-8px);
+   box-shadow: 0 18px 40px rgba(0, 123, 255, 0.3);
+}
+.principal-card::before {
+  content: attr(data-role);
+  position: absolute;
+  top: -15px;
+  left: 20px;
+  background-color: #ffdf70;
+  color: #2c3e50;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+}
+
+/* ===============================
+   ANIMATIONS & FOOTER
+   =============================== */
+
+@keyframes slideFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-card {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideFade 0.8s forwards;
+}
+
+.faculty-footer {
+  text-align: center;
+  padding: 30px 10px;
+  background-color: #007bff;
+  color: #fff;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  margin-top: 50px;
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+   =============================== */
+
+@media (max-width: 1024px) {
+  .faculty-hero {
+    height: 250px;
+  }
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+  .hero-text p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .faculty-container {
+    padding-top: 120px;
+  }
+
+  .principal-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .principal-img {
+    max-width: 180px;
+    margin-bottom: 15px;
+  }
+
+  .principal-info h2 {
+    font-size: 1.6rem;
+  }
+
+  .staff-description {
+    font-size: 0.85rem;
+  }
+
+  .principal-card.principal-bg::before,
+  .principal-card.vice-bg::before,
+  .principal-card.coordinator-bg::before {
+    left: 50%;
+    transform: translateX(-50%);
+    top: -10px;
+    font-size: 0.8rem;
+  }
+}
+.awards-loader-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.awards-smiley {
+  width: 8em;
+  height: 8em;
+}
+
+.awards-smiley__eye1,
+.awards-smiley__eye2,
+.awards-smiley__mouth1,
+.awards-smiley__mouth2 {
+  animation: eye1 3s ease-in-out infinite;
+}
+
+.awards-smiley__eye1,
+.awards-smiley__eye2 {
+  transform-origin: center;
+  transform-box: view-box;
+}
+
+.awards-smiley__eye2 {
+  animation-name: eye2;
+}
+
+.awards-smiley__mouth1 {
+  animation-name: mouth1;
+}
+
+.awards-smiley__mouth2 {
+  animation-name: mouth2;
+  visibility: hidden;
+}
+
+@keyframes eye1 {
+  from {
+    transform: rotate(-260deg) translate(0, -56px);
+  }
+  50%,
+  60% {
+    animation-timing-function: cubic-bezier(0.17, 0, 0.58, 1);
+    transform: rotate(-40deg) translate(0, -56px) scale(1);
+  }
+  to {
+    transform: rotate(225deg) translate(0, -56px) scale(0.35);
+  }
+}
+
+@keyframes eye2 {
+  from {
+    transform: rotate(-260deg) translate(0, -56px);
+  }
+  50% {
+    transform: rotate(40deg) translate(0, -56px) rotate(-40deg) scale(1);
+  }
+  52.5% {
+    transform: rotate(40deg) translate(0, -56px) rotate(-40deg) scale(1, 0);
+  }
+  55%,
+  70% {
+    animation-timing-function: cubic-bezier(0, 0, 0.28, 1);
+    transform: rotate(40deg) translate(0, -56px) rotate(-40deg) scale(1);
+  }
+  to {
+    transform: rotate(150deg) translate(0, -56px) scale(0.4);
+  }
+}
+
+@keyframes mouth1 {
+  from {
+    animation-timing-function: ease-in;
+    stroke-dasharray: 0 351.86;
+    stroke-dashoffset: 0;
+  }
+  25% {
+    animation-timing-function: ease-out;
+    stroke-dasharray: 175.93 351.86;
+    stroke-dashoffset: 0;
+  }
+  50% {
+    animation-timing-function: steps(1, start);
+    stroke-dasharray: 175.93 351.86;
+    stroke-dashoffset: -175.93;
+    visibility: visible;
+  }
+  75%,
+  to {
+    visibility: hidden;
+  }
+}
+
+@keyframes mouth2 {
+  from {
+    animation-timing-function: steps(1, end);
+    visibility: hidden;
+  }
+  50% {
+    animation-timing-function: ease-in-out;
+    visibility: visible;
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -351.86;
+  }
+}
+/* Wrapper */
+.principal-img,
+.teaching-image-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Image */
+.faculty-img,
+.teaching-image-wrapper img {
+  display: block;
+  transition: opacity .4s ease;
+}
+
+.loading {
+  opacity: 0;
+}
+
+.loaded {
+  opacity: 1;
+}
+
+/* Skeleton Loader */
+.faculty-image-loader {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 25%,
+    #e3e3e3 50%,
+    #f0f0f0 75%
+  );
+  background-size: 300% 100%;
+  animation: facultyShimmer 1.2s infinite;
+}
+
+@keyframes facultyShimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}

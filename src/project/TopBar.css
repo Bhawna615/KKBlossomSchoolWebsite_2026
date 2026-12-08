@@ -1,0 +1,77 @@
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  color: white;
+  padding: 12px px;
+  font-size: 14px;
+  flex-wrap: wrap; /* allow wrapping on small screens */
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  
+}
+
+.topbar-left .divider {
+  margin: 0 6px;
+}
+
+.email-link {
+  color: white;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.topbar-right {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.topbar-right .social {
+  color: white;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.topbar-right .social:hover {
+  color: #0d6efd; /* blue hover */
+}
+
+/* 📱 For most Android phones (360px–414px) */
+
+
+@media (max-width: 768px) {
+  .topbar-container{
+    padding: 10px !important;
+    
+  }
+  .topbar-right .social {
+    font-size: 0.6rem;
+  }
+  .topbar{
+    font-size: 0.7rem;
+  }
+  /* .topbar {
+    text-align: center;
+    padding: 8px 6px;
+  } */
+  /* .topbar-left {
+    justify-content: center;
+    margin-bottom: 6px;
+    flex-wrap: wrap;
+    gap: 6px;
+  } */
+  /* .topbar-right {
+    justify-content: center;
+    margin-top: 4px;
+    gap: 10px;
+    flex-wrap: wrap;
+  } */
+
+}
+
+ 

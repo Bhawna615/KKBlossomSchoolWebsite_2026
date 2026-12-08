@@ -1,0 +1,142 @@
+.images-swapper-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.image-swapper-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  cursor: pointer;
+  flex-wrap: nowrap;
+}
+
+@media (max-width: 1024px) {
+  .image-swapper-container {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+}
+
+.image-swapper-box {
+  width: 220px;
+  height: 220px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, 
+              rgba(0, 0, 0, 0.22) 0px 10px 10px;
+  transition: transform 0.4s ease-in-out;
+}
+
+.image-swapper-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1.5s ease-in;
+}
+
+.image-swapper-box img[src] {
+  opacity: 1;
+}
+
+.image-swapper-box:hover {
+  transform: scale(1.05);
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .images-swapper-wrapper {
+    max-width: 900px;
+    padding: 0 10px;
+  }
+  .image-swapper-box {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .images-swapper-wrapper {
+    max-width: 100vw;
+    padding: 0 5vw;
+  }
+  .image-swapper-box {
+    width: 120px;
+    height: 120px;
+  }
+  .image-swapper-container {
+    gap: 10px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+  .images-swapper-wrapper {
+    max-width: 100vw;
+    padding: 0;
+  }
+  .image-swapper-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 100vw;
+  }
+  .image-swapper-box {
+    width: 96vw;
+    height: 96vw;
+    max-width: 400px;
+    max-height: 400px;
+  }
+}
+/* Individual image loader */
+.image-loader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f8f8;
+  border-radius: 12px;
+  z-index: 5;
+}
+
+/* Loader while API is fetching */
+.image-swapper-page-loader {
+  width: 100%;
+  height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-spinner {
+  width: 45px;
+  height: 45px;
+  border: 5px solid #e0e0e0;
+  border-top: 5px solid #0F4C81;
+  border-radius: 50%;
+  animation: imageSpin 0.8s linear infinite;
+}
+
+@keyframes imageSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Required for the overlay loader */
+.image-swapper-box {
+  position: relative;
+  overflow: hidden;
+}
